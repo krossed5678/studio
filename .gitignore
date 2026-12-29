@@ -1,0 +1,8 @@
+secrets/
+*.key
+*token*.json
+*secret*.json
+__pycache__/
+*.log
+videos/
+renders/

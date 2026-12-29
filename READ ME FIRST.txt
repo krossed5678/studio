@@ -1,0 +1,19 @@
+YOUR STUDIO ON A NEW COMPUTER
+
+You need: Windows 10 or 11, about 60 GB of free space, and best an NVIDIA graphics card with 8 GB
+(without one, posting works the same, but voices and pictures take many times longer).
+Make the YouTube, Instagram and TikTok accounts of your channels before you start.
+
+1. Double-click "Install Studio.bat". It shows what it is going to get, you press Enter.
+2. After a few minutes the Studio opens in your browser. The rest goes on in the black window.
+3. In the Studio, page Channels: type the name of a channel, connect its accounts,
+   and describe it to Claude, Codex or Antigravity. Each channel gets its own voice, look and times.
+4. Save it, listen to the voices, and press "Start" for the first videos.
+
+Did something stop? Double-click "Install Studio.bat" again. It goes on where it was.
+
+For YouTube the Studio needs the small Google file of your project (yt_client_secret.json).
+On a computer that has the Studio already it lies in the folder content-ops-tools\secrets.
+Bring it over on a USB stick. Never send it by email or chat.
+
+Never let two computers post for the same channel, or videos go up twice.
